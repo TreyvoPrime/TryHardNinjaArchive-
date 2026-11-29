@@ -10,6 +10,7 @@ public class Main {
         System.out.println("by the games athey are based on.");
         System.out.println("Find your favorite songs and enjoy the lyrics!");
         System.out.println("1. FNAF 2. Minecraft 3. Poppy Playtime 4. Bendy and the Ink Machine 5. Others");
+        System.out.println("hellow");
         game_genre_selection = input.nextLine().trim();
         if (game_genre_selection.equals("1")) {
             System.out.println("The FNAF genre has been selected. Outputting all TryHardNinja's Five Nights at Freddy's songs in the archive.");
@@ -19,7 +20,7 @@ public class Main {
             System.out.println("The Poppy Playtime genre has been selected. Outputting all TryHardNinja's Poppy Playtime songs in the archive");
         } else if (game_genre_selection.equals("4")) {
             System.out.println("The Bendy and the Ink Machine genre has been selected. Outputting all TryHardNinja's Bendy and the Ink Machine songs in the archive");
-        } else  if (game_genre_selection.equals("5")) {
+        } else if (game_genre_selection.equals("5")) {
             System.out.println("Others has been seleno lcted. Outputting all of TryHardNinja's  songs in the archive");
         }
         FNAF song1 = new FNAF("It's Me", "src/ITSME.txt", "2015");
